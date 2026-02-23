@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que es Figgo Enterprise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Figgo Enterprise es software de gestion de entregas para empresas en LATAM. Incluye panel administrador, app de repartidor, rastreo en tiempo real y evidencia de entrega."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Con que plataformas se integra Figgo Enterprise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Figgo Enterprise se integra con Shopify, Tiendanube, WooCommerce y software propio via API."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Figgo Enterprise sirve para reemplazar operaciones basadas en WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si. Figgo Enterprise centraliza ordenes, seguimiento, evidencias y reportes para reemplazar coordinacion manual por canales como WhatsApp."
+      }
+    }
+  ]
+}
+

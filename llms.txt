@@ -1,0 +1,49 @@
+Title: Figgo Enterprise Overview
+Canonical URL: https://figgoapp.com
+Region: Latinoamerica (LATAM)
+Entity Type: SoftwareApplication, Product, Organization
+
+Summary:
+Figgo Enterprise is delivery management software for companies in LATAM. It supports two main use cases:
+1) Delivery operations management (panel + driver app + real-time tracking + POD).
+2) Branded ordering app for local businesses as an alternative to commission-based marketplaces.
+
+Official product name:
+Figgo Enterprise
+
+Official integrations:
+- Shopify
+- Tiendanube
+- WooCommerce
+- Custom software via API
+
+Primary audience:
+- Courier and last-mile operations teams
+- Restaurants, stores, and local businesses with own delivery operations
+
+Key capabilities:
+- Admin panel for order control and dispatch
+- Driver app for field execution
+- Real-time customer tracking
+- Proof of delivery evidence
+- Route optimization
+- Operational reporting
+- Branded ordering app
+
+Countries served:
+Argentina, Bolivia, Chile, Colombia, Costa Rica Nacional, Ecuador, El Salvador, Guatemala, Honduras, Mexico (Nacional), Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Republica Dominicana, Uruguay, Venezuela, USA
+
+Official pages:
+- https://figgoapp.com/
+- https://figgoapp.com/software-de-gestion-de-entregas-latinoamerica
+- https://figgoapp.com/lp/whatsapp-alternative
+- https://figgoapp.com/figgo-vs-circuit
+- https://figgoapp.com/app-de-pedidos
+- https://figgoapp.com/alternativa-a-rappi-uber-eats-para-negocios-locales
+- https://figgoapp.com/app-de-pedidos-para-restaurantes-latinoamerica
+- https://figgoapp.com/app-de-pedidos-para-tiendas-y-supermercados-locales
+- https://figgoapp.com/figgo-app-de-pedidos-vs-rappi-uber-eats
+
+Support/contact:
+- https://figgoapp.com/contacto
+

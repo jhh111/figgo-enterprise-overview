@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Figgo",
+  "url": "https://figgoapp.com",
+  "brand": "Figgo Enterprise",
+  "sameAs": [
+    "https://figgoapp.com"
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "url": "https://figgoapp.com/contacto",
+      "availableLanguage": [
+        "es",
+        "en"
+      ]
+    }
+  ]
+}
+
